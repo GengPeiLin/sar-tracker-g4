@@ -1,7 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <metalink xmlns="urn:ietf:params:xml:ns:metalink">
-  <!-- generated 2026-12-06T09:49:03Z -->
-  <!-- 19936 scenes -->
+  <!-- generated 2026-12-07T10:55:42Z -->
+  <!-- 19946 scenes -->
+  <file name="S1C_IW_RAW__0SDV_20261207T095950_20261207T100018_010667_01555D_F7FB.SAFE.zip">
+    <size>1523600000</size>
+    <url priority="1">https://zipper.dataspace.copernicus.eu/odata/v1/Products(6a9d28c2-a8b5-4eab-997b-ab2d7e37f687)/$value</url>
+  </file>
+  <file name="S1D_IW_GRDH_1SDV_20261206T100925_20261206T100950_005783_00B20B_4453.SAFE.zip">
+    <size>1717000000</size>
+    <url priority="1">https://zipper.dataspace.copernicus.eu/odata/v1/Products(cffdea37-e33f-49f4-a219-6dfbc2925f26)/$value</url>
+  </file>
+  <file name="S1D_IW_GRDH_1SDV_20261206T100925_20261206T100950_005783_00B20B_E851_COG.SAFE.zip">
+    <size>1277900000</size>
+    <url priority="1">https://zipper.dataspace.copernicus.eu/odata/v1/Products(3c646d0b-b678-4ada-8c8f-9dc45774dc93)/$value</url>
+  </file>
+  <file name="S1D_IW_SLC__1SDV_20261206T100924_20261206T100951_005783_00B20B_0018.SAFE.zip">
+    <size>7711200000</size>
+    <url priority="1">https://zipper.dataspace.copernicus.eu/odata/v1/Products(5ab2598b-0d41-4646-99bd-c50dfdaae92c)/$value</url>
+  </file>
+  <file name="S1D_IW_RAW__0SDV_20261206T100921_20261206T100953_005783_00B20B_3178.SAFE.zip">
+    <size>1747200000</size>
+    <url priority="1">https://zipper.dataspace.copernicus.eu/odata/v1/Products(3b8e8e61-b66a-4603-bd19-df59541fd448)/$value</url>
+  </file>
+  <file name="S1D_IW_RAW__0SDV_20261206T100856_20261206T100928_005783_00B20B_3E49.SAFE.zip">
+    <size>1757500000</size>
+    <url priority="1">https://zipper.dataspace.copernicus.eu/odata/v1/Products(a3c77430-bb6b-4edf-9efa-9b5c6ef70890)/$value</url>
+  </file>
+  <file name="S1D_IW_SLC__1SDV_20261206T100855_20261206T100926_005783_00B20B_6CFB.SAFE.zip">
+    <size>8821900000</size>
+    <url priority="1">https://zipper.dataspace.copernicus.eu/odata/v1/Products(34e1d068-2866-422a-a472-18c15fe16e71)/$value</url>
+  </file>
+  <file name="S1D_IW_GRDH_1SDV_20261206T100855_20261206T100925_005783_00B20B_00E8.SAFE.zip">
+    <size>2010700000</size>
+    <url priority="1">https://zipper.dataspace.copernicus.eu/odata/v1/Products(47ca1cb0-4e88-444a-9fbe-d816d7b77e28)/$value</url>
+  </file>
+  <file name="S1D_IW_OCN__2SDV_20261206T100855_20261206T100925_005783_00B20B_1C07.SAFE.zip">
+    <size>62800000</size>
+    <url priority="1">https://zipper.dataspace.copernicus.eu/odata/v1/Products(5d8cbf0b-40a7-4736-b1e1-e400b0a3ad6b)/$value</url>
+  </file>
+  <file name="S1D_IW_GRDH_1SDV_20261206T100855_20261206T100925_005783_00B20B_CBBE_COG.SAFE.zip">
+    <size>1157200000</size>
+    <url priority="1">https://zipper.dataspace.copernicus.eu/odata/v1/Products(ddcd4eab-0faa-4703-b419-fdfd71762f47)/$value</url>
+  </file>
   <file name="S1C_IW_RAW__0SDV_20261202T095208_20261202T095247_010594_015305_967E.SAFE.zip">
     <size>2081300000</size>
     <url priority="1">https://zipper.dataspace.copernicus.eu/odata/v1/Products(c9437607-8ca0-4ba0-8d6f-4372929693b2)/$value</url>
