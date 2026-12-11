@@ -1,11 +1,211 @@
 {
-  "version": "2026-12-10",
-  "updated_at": "2026-12-10 16:18 UTC",
-  "last_successful_fetch": "2026-12-10T16:18:00.938634+00:00",
+  "version": "2026-12-11",
+  "updated_at": "2026-12-11 17:33 UTC",
+  "last_successful_fetch": "2026-12-11T17:33:34.835312+00:00",
   "bootstrap_completed": true,
   "bootstrap_started_at": "2014-04-03T00:00:00+00:00",
   "incremental_overlap_days": 2,
   "frames": [
+    {
+      "source": "ASF",
+      "granule": "S1D_IW_SLC__1SDV_20261210T214438_20261210T214508_005848_00B45A_94E5",
+      "platform": "Sentinel-1D",
+      "sensor": "C-SAR",
+      "date": "2026-12-10T21:44:38Z",
+      "stop_time": "2026-12-10T21:45:08Z",
+      "mode": "IW",
+      "polarization": "VV+VH",
+      "orbit": 5848,
+      "path_number": 32,
+      "frame_number": 525,
+      "direction": "DESCENDING",
+      "product_type": "SLC",
+      "processing_level": "SLC",
+      "footprint": {
+        "coordinates": [
+          [
+            [
+              123.489464,
+              20.819111
+            ],
+            [
+              121.096291,
+              21.242971
+            ],
+            [
+              120.738258,
+              19.395691
+            ],
+            [
+              123.101959,
+              18.967869
+            ],
+            [
+              123.489464,
+              20.819111
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "asf_url": "https://datapool.asf.alaska.edu/SLC/SD/S1D_IW_SLC__1SDV_20261210T214438_20261210T214508_005848_00B45A_94E5.zip",
+      "download_url": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(61e6ce1d-ddba-4aad-a19b-5446ec1bf905)/$value",
+      "copernicus_url": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(61e6ce1d-ddba-4aad-a19b-5446ec1bf905)/$value",
+      "browse_url": "",
+      "file_size_mb": 8746.7,
+      "satellite_id": "Sentinel-1D",
+      "track_label": "OTHER_S1"
+    },
+    {
+      "source": "ASF",
+      "granule": "S1D_IW_GRDH_1SDV_20261210T214438_20261210T214507_005848_00B45A_D2C1",
+      "platform": "Sentinel-1D",
+      "sensor": "C-SAR",
+      "date": "2026-12-10T21:44:38Z",
+      "stop_time": "2026-12-10T21:45:07Z",
+      "mode": "IW",
+      "polarization": "VV+VH",
+      "orbit": 5848,
+      "path_number": 32,
+      "frame_number": 525,
+      "direction": "DESCENDING",
+      "product_type": "GRD_HD",
+      "processing_level": "GRD_HD",
+      "footprint": {
+        "coordinates": [
+          [
+            [
+              123.488556,
+              20.818609
+            ],
+            [
+              121.078438,
+              21.245335
+            ],
+            [
+              120.735641,
+              19.479259
+            ],
+            [
+              123.118004,
+              19.048592
+            ],
+            [
+              123.488556,
+              20.818609
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "asf_url": "https://datapool.asf.alaska.edu/GRD_HD/SD/S1D_IW_GRDH_1SDV_20261210T214438_20261210T214507_005848_00B45A_D2C1.zip",
+      "download_url": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(31673006-cd9f-43d1-ba5e-d14959788eb0)/$value",
+      "copernicus_url": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(31673006-cd9f-43d1-ba5e-d14959788eb0)/$value",
+      "browse_url": "https://datapool.asf.alaska.edu/BROWSE/SD/S1D_IW_GRDH_1SDV_20261210T214438_20261210T214507_005848_00B45A_D2C1.jpg",
+      "file_size_mb": 2016.6,
+      "satellite_id": "Sentinel-1D",
+      "track_label": "OTHER_S1"
+    },
+    {
+      "source": "Copernicus",
+      "granule": "S1D_IW_GRDH_1SDV_20261210T214438_20261210T214507_005848_00B45A_F364_COG",
+      "platform": "S1D",
+      "sensor": "C-SAR",
+      "date": "2026-12-10T21:44:38.039225Z",
+      "stop_time": "2026-12-10T21:45:07.333264Z",
+      "mode": "IW",
+      "polarization": "VV&VH",
+      "orbit": 32,
+      "path_number": 32,
+      "frame_number": "",
+      "direction": "DESCENDING",
+      "product_type": "GRD",
+      "processing_level": "GRD",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              123.118004,
+              19.048592
+            ],
+            [
+              123.488556,
+              20.818609
+            ],
+            [
+              121.078438,
+              21.245335
+            ],
+            [
+              120.735641,
+              19.479259
+            ],
+            [
+              123.118004,
+              19.048592
+            ]
+          ]
+        ]
+      },
+      "asf_url": "",
+      "download_url": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(859cb606-155b-43d9-ac9e-0106cb0bc130)/$value",
+      "copernicus_url": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(859cb606-155b-43d9-ac9e-0106cb0bc130)/$value",
+      "browse_url": "",
+      "file_size_mb": 1062.3,
+      "satellite_id": "S1D",
+      "track_label": "OTHER_S1"
+    },
+    {
+      "source": "Copernicus",
+      "granule": "S1D_IW_OCN__2SDV_20261210T214438_20261210T214507_005848_00B45A_E0EC",
+      "platform": "S1D",
+      "sensor": "C-SAR",
+      "date": "2026-12-10T21:44:38.039225Z",
+      "stop_time": "2026-12-10T21:45:07.333264Z",
+      "mode": "IW",
+      "polarization": "VV&VH",
+      "orbit": 32,
+      "path_number": 32,
+      "frame_number": "",
+      "direction": "DESCENDING",
+      "product_type": "UNKNOWN",
+      "processing_level": "UNKNOWN",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              123.118004,
+              19.048592
+            ],
+            [
+              123.488556,
+              20.818609
+            ],
+            [
+              121.078247,
+              21.245367
+            ],
+            [
+              120.735458,
+              19.479292
+            ],
+            [
+              123.118004,
+              19.048592
+            ]
+          ]
+        ]
+      },
+      "asf_url": "",
+      "download_url": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(fabbdccd-1d44-4cd2-a93b-69a25e439376)/$value",
+      "copernicus_url": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(fabbdccd-1d44-4cd2-a93b-69a25e439376)/$value",
+      "browse_url": "",
+      "file_size_mb": 101.7,
+      "satellite_id": "S1D",
+      "track_label": "OTHER_S1"
+    },
     {
       "source": "ASF",
       "granule": "S1C_IW_GRDH_1SDV_20261209T215216_20261209T215230_010703_015698_A839",
