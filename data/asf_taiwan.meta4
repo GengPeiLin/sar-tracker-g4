@@ -1,7 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <metalink xmlns="urn:ietf:params:xml:ns:metalink">
-  <!-- generated 2026-12-13T15:26:43Z -->
-  <!-- 8345 scenes -->
+  <!-- generated 2026-12-14T16:46:59Z -->
+  <!-- 8353 scenes -->
+  <file name="S1C_IW_SLC__1SDV_20261214T095206_20261214T095247_010769_0158EC_2C38">
+    <size>11593400000</size>
+    <url priority="1">https://datapool.asf.alaska.edu/SLC/SC/S1C_IW_SLC__1SDV_20261214T095206_20261214T095247_010769_0158EC_2C38.zip</url>
+  </file>
+  <file name="S1C_IW_GRDH_1SDV_20261214T095206_20261214T095247_010769_0158EC_E9B4">
+    <size>2768100000</size>
+    <url priority="1">https://datapool.asf.alaska.edu/GRD_HD/SC/S1C_IW_GRDH_1SDV_20261214T095206_20261214T095247_010769_0158EC_E9B4.zip</url>
+  </file>
+  <file name="S1D_IW_GRDH_1SDV_20261213T100121_20261213T100146_005885_00B5AA_E104">
+    <size>1717000000</size>
+    <url priority="1">https://datapool.asf.alaska.edu/GRD_HD/SD/S1D_IW_GRDH_1SDV_20261213T100121_20261213T100146_005885_00B5AA_E104.zip</url>
+  </file>
+  <file name="S1D_IW_SLC__1SDV_20261213T100120_20261213T100147_005885_00B5AA_6C8A">
+    <size>7682000000</size>
+    <url priority="1">https://datapool.asf.alaska.edu/SLC/SD/S1D_IW_SLC__1SDV_20261213T100120_20261213T100147_005885_00B5AA_6C8A.zip</url>
+  </file>
+  <file name="S1D_IW_GRDH_1SDV_20261213T100056_20261213T100121_005885_00B5AA_04CA">
+    <size>1716500000</size>
+    <url priority="1">https://datapool.asf.alaska.edu/GRD_HD/SD/S1D_IW_GRDH_1SDV_20261213T100056_20261213T100121_005885_00B5AA_04CA.zip</url>
+  </file>
+  <file name="S1D_IW_SLC__1SDV_20261213T100055_20261213T100122_005885_00B5AA_7371">
+    <size>7681300000</size>
+    <url priority="1">https://datapool.asf.alaska.edu/SLC/SD/S1D_IW_SLC__1SDV_20261213T100055_20261213T100122_005885_00B5AA_7371.zip</url>
+  </file>
+  <file name="S1D_IW_SLC__1SDV_20261213T100027_20261213T100057_005885_00B5AA_6C29">
+    <size>8790500000</size>
+    <url priority="1">https://datapool.asf.alaska.edu/SLC/SD/S1D_IW_SLC__1SDV_20261213T100027_20261213T100057_005885_00B5AA_6C29.zip</url>
+  </file>
+  <file name="S1D_IW_GRDH_1SDV_20261213T100027_20261213T100056_005885_00B5AA_8B93">
+    <size>2010300000</size>
+    <url priority="1">https://datapool.asf.alaska.edu/GRD_HD/SD/S1D_IW_GRDH_1SDV_20261213T100027_20261213T100056_005885_00B5AA_8B93.zip</url>
+  </file>
   <file name="NISAR_L2_PR_GSLC_038_010_A_014_2005_DHDH_A_20261211T210830_20261211T210839_P05036_N_P_J_001">
     <url priority="1">https://nisar.asf.earthdatacloud.nasa.gov/NISAR/NISAR_L2_GSLC_V1/NISAR_L2_PR_GSLC_038_010_A_014_2005_DHDH_A_20261211T210830_20261211T210839_P05036_N_P_J_001/NISAR_L2_PR_GSLC_038_010_A_014_2005_DHDH_A_20261211T210830_20261211T210839_P05036_N_P_J_001.h5</url>
   </file>
