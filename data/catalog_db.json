@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-17",
-  "updated_at": "2026-12-17 07:59 UTC",
-  "last_successful_fetch": "2026-12-17T07:59:37.179661+00:00",
+  "version": "2026-12-18",
+  "updated_at": "2026-12-18 07:42 UTC",
+  "last_successful_fetch": "2026-12-18T07:42:05.432819+00:00",
   "bootstrap_completed": true,
   "bootstrap_started_at": "2014-04-03T00:00:00+00:00",
   "incremental_overlap_days": 2,
