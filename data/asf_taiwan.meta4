@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <metalink xmlns="urn:ietf:params:xml:ns:metalink">
-  <!-- generated 2026-12-22T08:25:00Z -->
-  <!-- 8428 scenes -->
+  <!-- generated 2026-12-23T08:15:25Z -->
+  <!-- 8430 scenes -->
+  <file name="S1D_IW_SLC__1SDV_20261222T214437_20261222T214508_006023_00BA68_6A24">
+    <size>8747000000</size>
+    <url priority="1">https://datapool.asf.alaska.edu/SLC/SD/S1D_IW_SLC__1SDV_20261222T214437_20261222T214508_006023_00BA68_6A24.zip</url>
+  </file>
+  <file name="S1D_IW_GRDH_1SDV_20261222T214437_20261222T214506_006023_00BA68_4F15">
+    <size>2016600000</size>
+    <url priority="1">https://datapool.asf.alaska.edu/GRD_HD/SD/S1D_IW_GRDH_1SDV_20261222T214437_20261222T214506_006023_00BA68_4F15.zip</url>
+  </file>
   <file name="S1C_IW_GRDH_1SDV_20261221T215216_20261221T215230_010878_015C81_EF3A">
     <size>957600000</size>
     <url priority="1">https://datapool.asf.alaska.edu/GRD_HD/SC/S1C_IW_GRDH_1SDV_20261221T215216_20261221T215230_010878_015C81_EF3A.zip</url>
