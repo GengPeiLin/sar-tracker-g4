@@ -1,13 +1,13 @@
 {
-  "version": "2026-12-29",
-  "updated_at": "2026-12-29 09:02 UTC",
-  "query_start": "2026-12-26T09:16:58.955943+00:00",
-  "query_end": "2026-12-29T09:02:13.717669+00:00",
+  "version": "2026-12-30",
+  "updated_at": "2026-12-30 08:57 UTC",
+  "query_start": "2026-12-27T09:02:13.717669+00:00",
+  "query_end": "2026-12-30T08:57:00.226502+00:00",
   "days_back": 7,
   "bootstrap_completed": true,
   "last_successful_fetch": "2026-12-29T09:02:13.717669+00:00",
-  "total_frames": 21008,
-  "asf_count": 8490,
+  "total_frames": 21009,
+  "asf_count": 8491,
   "copernicus_count": 20052,
   "focus_tracks": [
     "A69",
@@ -16,13 +16,13 @@
     "OTHER_S1"
   ],
   "track_summary": {
-    "NISAR": 954,
+    "NISAR": 955,
     "OTHER_S1": 5144,
     "A69": 8232,
     "D105": 6678
   },
   "satellite_summary": {
-    "NISAR": 954,
+    "NISAR": 955,
     "Sentinel-1C": 491,
     "S1C": 1038,
     "Sentinel-1D": 186,
@@ -279,6 +279,56 @@
       "download_url": "",
       "copernicus_url": "",
       "browse_url": "https://nisar.asf.earthdatacloud.nasa.gov/BROWSE/NISAR_L2_GCOV_V1/NISAR_L2_PR_GCOV_039_061_D_077_4005_DHDH_A_20261227T103832_20261227T103900_P05036_N_F_J_001/NISAR_L2_PR_GCOV_039_061_D_077_4005_DHDH_A_20261227T103832_20261227T103900_P05036_N_F_J_001_LATLON.png",
+      "file_size_mb": 0.0,
+      "satellite_id": "NISAR",
+      "track_label": "NISAR"
+    },
+    {
+      "source": "ASF",
+      "granule": "NISAR_L1_PR_RSLC_039_061_D_077_4005_DHDH_A_20261227T103832_20261227T103900_P05036_N_F_J_001",
+      "platform": "NISAR",
+      "sensor": "L-SAR",
+      "date": "2026-12-27T10:38:32Z",
+      "stop_time": "2026-12-27T10:39:00Z",
+      "mode": "",
+      "polarization": null,
+      "orbit": 7426,
+      "path_number": 61,
+      "frame_number": 77,
+      "direction": "DESCENDING",
+      "product_type": "RSLC",
+      "processing_level": "RSLC",
+      "footprint": {
+        "coordinates": [
+          [
+            [
+              118.82143,
+              23.78388
+            ],
+            [
+              118.34743,
+              22.06327
+            ],
+            [
+              120.70636,
+              21.48439
+            ],
+            [
+              121.216,
+              23.19341
+            ],
+            [
+              118.82143,
+              23.78388
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "asf_url": "https://nisar.asf.earthdatacloud.nasa.gov/NISAR/NISAR_L1_RSLC_V1/NISAR_L1_PR_RSLC_039_061_D_077_4005_DHDH_A_20261227T103832_20261227T103900_P05036_N_F_J_001/NISAR_L1_PR_RSLC_039_061_D_077_4005_DHDH_A_20261227T103832_20261227T103900_P05036_N_F_J_001.h5",
+      "download_url": "",
+      "copernicus_url": "",
+      "browse_url": "https://nisar.asf.earthdatacloud.nasa.gov/BROWSE/NISAR_L1_RSLC_V1/NISAR_L1_PR_RSLC_039_061_D_077_4005_DHDH_A_20261227T103832_20261227T103900_P05036_N_F_J_001/NISAR_L1_PR_RSLC_039_061_D_077_4005_DHDH_A_20261227T103832_20261227T103900_P05036_N_F_J_001_LATLON.png",
       "file_size_mb": 0.0,
       "satellite_id": "NISAR",
       "track_label": "NISAR"
